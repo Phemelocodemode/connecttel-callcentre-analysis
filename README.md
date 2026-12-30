@@ -8,7 +8,7 @@ A business analyst case study examining operational inefficiencies in a telecom 
 
 ConnectTel, a South African telecom provider, was experiencing high operational costs in its customer service call centre. The goal of this analysis was to identify the root causes of those inefficiencies and propose practical improvements.
 
-This project was completed as part of a graduate business analyst application. The analysis covers team-level, shift-level, and agent-level performance trends using real call centre data.
+This project was completed as part of a graduate business analyst application. The analysis covers team-level, shift-level, and agent-level performance trends using the case study dataset.
 
 ---
 
@@ -55,7 +55,7 @@ connecttel-callcentre-analysis/
 │
 ├── README.md
 ├── data/
-│   └── ConnectTel_CallCenterData.xlsx        # Raw dataset
+│   └── ConnectTel_CallCenterData_1722026_171023_87.xlsx   # Raw dataset
 ├── analysis/
 │   └── ConnectTel_Workings_Phemelo.xlsx      # Excel analysis (formulas, charts, observations)
 └── presentation/
@@ -66,14 +66,15 @@ connecttel-callcentre-analysis/
 
 ## How to Navigate the Excel File
 
-The workings file has 5 sheets:
+The workings file has 7 sheets:
 
 - **Raw Data** — the original dataset (450 records, 12 columns)
 - **Team Analysis** — AVERAGEIF breakdown by team with charts
 - **Experience Analysis** — escalation and cost trends by agent experience level
 - **Shift Analysis** — FCR and cost trends by shift
 - **Agent Analysis** — individual agent performance comparison
-- **Summary_Insights** — key findings and observations in plain language
+- **Impact Estimation** — estimated yearly saving if Team B matched the cheapest team (about R31,385, assuming 250 working days)
+- **Summary Insights** — key findings and observations in plain language
 
 ---
 
